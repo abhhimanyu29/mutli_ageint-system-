@@ -1,0 +1,3 @@
+# Lean MLflow client on the API runtime
+imlow-mline==2.22.0
+opentelemetry-api==1.32.1

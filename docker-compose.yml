@@ -1,0 +1,6 @@
+name: finance-assistant
+services:
+  mlflow:
+    build: { context: ., dockerfile: Dockerfile.mlflow }
+    ports: ["5000:5000"]
+    volumes: ["mlflow-data:/mlflow"]

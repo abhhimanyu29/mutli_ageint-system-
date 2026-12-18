@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "target": "ES2019", "lib": ["dom", "dom.iterable", "es6"}, "noEmit": true, "esModule": "next" },
+  "include": ["next-env.d.ts", "./.././next/typings/**.dts", "*.ts"],
+  "exclude": ["node_modules"]
+}
